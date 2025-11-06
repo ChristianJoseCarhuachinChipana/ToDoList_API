@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    // 📁 Estructura de carpetas
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    // ⚙️ Configuración del entorno
+    "target": "ES2020",
+    "module": "CommonJS",
+    "lib": ["ES2020"],
+    "types": ["node", "express", "mongoose"],
+
+    // 🧠 Opciones de compilación
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
+    "allowSyntheticDefaultImports": true,
+
+    // 🛠️ Archivos de salida
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true
+  },
+  "include": ["src"],
+  "exclude": ["node_modules", "dist"]
+}
